@@ -1,0 +1,11 @@
+section{
+  width: 550px;
+  margin: 200px auto;
+}
+
+p{
+/*  -webkit-column-count: 3;*/
+/*  -webkit-column-width: 100px;*/
+  -webkit-columns: 2;
+  -webkit-column-gap: 20px;
+}

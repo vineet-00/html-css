@@ -1,0 +1,11 @@
+.animate-this{
+  width: 200px;
+  height: 200px;
+  background: #f00;
+  margin: auto;
+  -webkit-transition: -webkit-transform 0.5s ease;
+}
+
+.animate-this:hover{
+  -webkit-transform: rotate(90deg);
+}

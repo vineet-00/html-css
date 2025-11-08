@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Circle-counts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="blah">
+    <h1 id="count">0</h1>
+  </div>
+
+  <script>
+    var myEle = document.querySelector("#blah");
+    myEle.addEventListener("transitionend", updateCount, false);
+    
+    var h1Ele = document.querySelector("#count"); // Fixed selector
+    var count = 0; // Declare count variable
+
+    function updateCount(e) {
+        count++; // Increment count
+        h1Ele.textContent = count; // Update count in h1
+    }
+</script>
+
+</body>
+</html>

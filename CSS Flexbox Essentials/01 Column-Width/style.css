@@ -1,0 +1,39 @@
+body{
+  font-family: sans-serif;
+}
+
+.container{
+  background: #555;
+  width: 800px;
+  height: 400px;
+  margin: 40px auto;
+  display: flex;
+}
+
+.item{
+  color: white;
+/*  flex-basis: 150px;*/
+  flex-basis: 400px;
+
+}
+
+.item1{
+  background: #d02;
+/*  flex-grow: 1;*/
+  flex-shrink: 2;
+}
+.item2{
+  background: #138;
+/*  flex-grow: 2;*/
+  flex-shrink: 1;
+}
+.item3{
+  background: #262;
+/*  flex-grow: 1;*/
+  flex-shrink: 1;
+}
+.item4{
+  background: orange;
+/*  flex-grow: 1;*/
+  flex-shrink: 1;
+}

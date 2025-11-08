@@ -1,0 +1,32 @@
+body{
+  background: #eee;
+}
+
+#main{
+  width: 330px;
+  height: 330px;
+  margin: 50px auto;
+}
+
+.pictureContainer{
+  display: inline-block;
+  float: left;
+  margin: 5px;
+  height: 150px ;
+  overflow: hidden;
+  width: 150px;
+  border: 1px solid #CCCCCC;
+}
+
+.pictureContainer img{
+  position: relative;
+  transform: translate3d(0px, 0px, 0px);
+  transition: transform .2s ease-in-out;
+}
+
+.pictureContainer img:hover{
+  transform: translate3d(0px, -150px, 0px);
+}
+
+
+

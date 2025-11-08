@@ -1,0 +1,13 @@
+.animate-this{
+  width: 200px;
+  height: 200px;
+  background: #060;
+  position: absolute;
+  -webkit-animation: left-to-right 2s linear;
+}
+
+@-webkit-keyframes left-to-right{
+  0%{ left: 0px; top:0px; }
+  50%{ top:200px; }
+  100%{ left: 600px; top: 0px;}
+}

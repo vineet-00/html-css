@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS 3D Transform</title>
+
+  <style>
+
+    body{
+      -webkit-perspective: 500px;
+      -webkit-perspective-origin: 100% 100%;
+    }
+
+    #box1{
+      width: 100px;
+      height: 100px;
+      background: red;
+
+      -webkit-transform: translateX(400px) rotateX(40deg);
+      -webkit-trnasform-origin: ;
+    }
+
+    #box2{
+      width: 100px;
+      height: 100px;
+      background: green;
+
+      -webkit-transform: translateX(400px) rotateX(40deg);
+    }
+</style>
+
+</head>
+<body>
+  <div id="box1"></div>
+  <div id="box2"></div>
+</body>
+</html>

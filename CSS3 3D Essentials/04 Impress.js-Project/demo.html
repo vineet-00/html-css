@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impress.js</title>
+  <style>
+    .box{
+      min-width: 200px;
+      padding: 10px;
+      background: #EEE;
+      border: 1px solid #ccc;
+    }
+
+  </style>
+</head>
+<body>
+  <a href="#" id="nxt">Next</a>
+  <a href="#" id="prev">Prev</a>
+  <a href="#" id="end">End</a>
+  <div id="impress">
+    <div class="step box" data-x = "300" data-y="400" data-z="400"><h1>H1 I am the first step</h1></div>
+    <div class="step box" data-rotate-z="10" data-rotate-y="40" data-rotate-x="90"><h2>Hello World</h2></div>
+    <div class="step" data-scale="3" data-x="2000" id="ends"><h1>Scale ME!!</h1><img src="https://www.researchgate.net/profile/Tuan-Dang-11/publication/3560919/figure/fig5/AS:349435423936512@1460323305015/Aerial-image-350x350_Q320.jpg" width='350px' height='350px' alt="Scale"></div>
+  </div>
+
+
+  <script src="JS/impress.js"></script>
+  <script>
+    impress().init();
+    var next = document.getElementById('nxt');
+    next.addEventListener('click', function(){
+      impress().next();
+    }, false)
+
+    var prev = document.getElementById('prev');
+    prev.addEventListener('click', function(){
+      impress().prev();
+    }, false);
+
+    var end = document.getElementById('end');
+    end.addEventListener('click', function(){
+      impress().goto('ends', 4000);
+    }, false);
+  </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+body, html{
+  min-height: 100%;
+}
+body{
+  background: -webkit-linear-gradient(top, #e3e3e3, white);
+}
+
+.box{
+  margin: auto;
+  width: 400px;
+  height: 500px;
+  background: black;
+/*  background: -webkit-linear-gradient(left, red 50%, #e70303 50%, #22bd22 50.1%, #12c152 50.1%);*/
+  color: white;
+}

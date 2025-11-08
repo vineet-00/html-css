@@ -1,0 +1,19 @@
+
+.container{
+  display: grid;
+  grid-template-columns: 30% 70%;
+}
+
+.main-header, .main-footer {
+  background: #333;
+  color: #f9f9f9;
+  grid-column: 1/span 2;
+}
+
+.sidebar{
+  background: #ddd;
+}
+
+.main-header, .main-footer, .sidebar, .main{
+  padding: 20px;
+}

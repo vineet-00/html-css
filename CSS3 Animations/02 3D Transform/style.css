@@ -1,0 +1,34 @@
+body{
+  font-family: Helvetica, Tahoma, Arial, sans-serif;
+  color: #fff;
+}
+
+.animate{
+  text-align: center;
+  width: 100px;
+  height: 100px;
+  background: #f00;
+  margin: 10px;
+  float: left;
+  -webkit-transition: -webkit-transform 0.5s ease;
+}
+
+.rotate:hover{
+  -webkit-transform: rotate(360deg);
+}
+
+.rotateX:hover{
+  -webkit-transform: rotateX(360deg);
+}
+
+.rotateY:hover{
+  -webkit-transform: rotateY(360deg);
+}
+
+.rotateZ:hover{
+  -webkit-transform: rotateZ(360deg);
+}
+
+.rotateXYZ:hover{
+  -webkit-transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+}

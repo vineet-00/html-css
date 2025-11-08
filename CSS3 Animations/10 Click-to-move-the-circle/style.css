@@ -1,0 +1,26 @@
+body{
+  background: #FFF;
+  margin: 0;
+  padding: 50px;
+}
+
+
+#container{
+  width: 550px;
+  height: 350px;
+  border: 15px #EDEDED solid;
+  background: #f2f2f2f2;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+#thing{
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: rgb(255, 207, 0);
+  border: 15px rgb(255, 199, 0) solid;
+
+  -webkit-transform: translate3D(50px, 50px, 0);
+  -webkit-transition: -webkit-transform .3s cubic-bezier(0, .64, .52, .24);
+}

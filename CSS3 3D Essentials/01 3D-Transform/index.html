@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS 3D Transform</title>
+
+  <style>
+    div{
+      width: 100px;
+      height: 100px;
+      background: red;
+
+/*      -webkit-transform: translateX(100px) translateY(300px) translateZ(300px);*/
+      -webkit-transform: translate3D(100px,300px,300px)  scale3D(2,.7,3)  rotate3D(0, 0, 1, 40deg);
+
+}
+</style>
+
+</head>
+<body>
+  <div></div>
+</body>
+</html>

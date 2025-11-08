@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Move to click position</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <div id="thing"></div>
+  </div>
+</body>
+
+<script>
+  var circle = document.querySelector("#thing");
+var box = document.querySelector("#container");
+
+box.addEventListener("click", getClickedPosition, false);
+
+function getClickedPosition(e) {
+  var parentpos = getPosition(box);
+  var xpos = e.clientX - parentpos.x - circle.offsetWidth / 2;
+  var ypos = e.clientY - parentpos.y - circle.offsetHeight / 2;
+
+  var translateVal = `translate3D(${xpos}px, ${ypos}px, 0)`;
+  circle.style.transform = translateVal;
+}
+
+function getPosition(ele) {
+  var xpos = 0;
+  var ypos = 0;
+
+  while (ele) {
+    xpos += (ele.offsetLeft - ele.scrollLeft + ele.clientLeft);
+    ypos += (ele.offsetTop - ele.scrollTop + ele.clientTop);
+    ele = ele.offsetParent; // Move up to the next parent
+  }
+
+  return { x: xpos, y: ypos };
+}
+
+</script>
+
+</html>

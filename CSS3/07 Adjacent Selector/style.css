@@ -1,0 +1,36 @@
+.container{
+  width: 800px;
+/*  background: #e6e6e6;*/
+  margin: auto;
+  overflow: hidden;
+}
+
+li{
+  float: left;
+  margin-right: 20px;
+  margin-bottom: 20px;
+  list-style: none;
+  width: 200px;
+  height: 200px;
+  line-height: 200px;
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+  background: #e6e6e6;
+}
+
+/*li:first-child{
+  background: green;
+}
+
+li:last-child{
+  background: green;
+}*/
+/*
+li:nth-child(3n+1){
+  background: green;
+}*/
+
+h2 + p{
+  font-size: 1.5em;
+}

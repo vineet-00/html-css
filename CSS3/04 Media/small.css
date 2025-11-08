@@ -1,0 +1,13 @@
+@media screen and (max-width: 800px){
+  p{
+    -webkit-columns: 2;
+  -webkit-column-gap: 20px;
+  }
+}
+
+@media screen and (max-width: 500px){
+  p{
+    -webkit-columns: 1;
+  -webkit-column-gap: 20px;
+  }
+}

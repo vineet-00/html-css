@@ -1,0 +1,15 @@
+h1{
+	font-size: 120px;
+	margin-top: 50px;
+	text-align: center;
+	letter-spacing: -5px;
+	font-family: sans-serif;
+	color: black;
+	text-shadow: 
+	5px 1px 0 white,
+	6px 2px 5px red;
+}
+
+body{
+	background: #666;
+}

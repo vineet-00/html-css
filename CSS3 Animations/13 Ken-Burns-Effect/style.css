@@ -1,0 +1,39 @@
+body{
+  background: #f4f4f4;
+  padding: 10px;
+}
+
+h1{
+  font-family: sans-serif;
+  font-size: 48px;
+  color: #3399ff;
+}
+
+.img-container{
+  width: 450px;
+  height: 300px;
+  overflow: hidden;
+/*  border: 10px #333 solid;*/
+}
+
+.img-container img{
+  -webkit-animation: kenburns 10s infinite;
+}
+
+@keyframes kenburns{
+  0%{
+    opacity: 0;
+  }
+  5%{
+    opacity: 1;
+  }
+  95%{
+    -webkit-transform: scale3D(1.5, 1.5, 1.5) translate3D(-190px, -120px, 0);
+    -webkit-animation-timing-function: ease-in;
+    opacity: 1;
+  }
+  100%{
+    -webkit-transform: scale3D(2, 2, 2) translate3D(-170px, -100px, 0);
+    opacity: 0;
+  }
+}

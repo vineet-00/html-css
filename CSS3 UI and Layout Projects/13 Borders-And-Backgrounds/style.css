@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  line-height: 1.3;
+  background: #181818;
+}
+.wrapper {
+  max-width: 50rem;
+  width: 100%;
+  margin: 0 auto;
+}
+.slider {
+  position: relative;
+  margin: 2rem 0;
+  display: inline-block;
+  padding-bottom: 2.5rem;
+}
+.slide-switch {
+  display: none;
+}
+.slide-label {
+  position: absolute;
+  bottom: -3rem;
+  display: block;
+  z-index: 5;
+  height: 1rem;
+  width: 1rem;
+  text-indent: 1rem;
+  overflow: hidden;
+  background: #666;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.25s;
+  transform: translateX(2000%);
+}
+.slide-label:nth-of-type(1) {
+  left: 1rem;
+}
+.slide-label:nth-of-type(2) {
+  left: 2.5rem;
+}
+.slide-label:nth-of-type(3) {
+  left: 4rem;
+}
+.slide-label:nth-of-type(4) {
+  left: 5.5rem;
+}
+.slide-label:nth-of-type(5) {
+  left: 7rem;
+}
+
+.slider {
+  width: 800px;
+  height: 533px;
+  box-shadow: 0 10px 10px 0 rgba(0,0,0,0.5);
+}
+
+.slide-switch:checked + .slide-label {
+  background: #fff;
+}
+
+.slide-switch:not(:checked) + .slide-label + .slide-content {
+  pointer-events: none;
+}
+
+/* The selected slide */
+.slide-switch:checked + .slide-label + .slide-content {
+  width: 100%;
+  height: 100%;
+  left: 0;
+  right: 0;
+  top: 0;
+  opacity: 1;
+  z-index: 2;
+}
+
+.slide-content {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right:0;
+  background: white;
+  opacity: 0;
+  transition: opacity 1s;
+  border: 20px solid transparent;
+  border-image-slice: 10;
+}
+
+#slide_1  + .slide-label + .slide-content {
+  border-image-source: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/BiBZJ6J.jpg');
+}
+
+#slide_2  + .slide-label + .slide-content {
+  border-image-source: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/Q61VWzO.jpg');
+}
+
+#slide_3  + .slide-label + .slide-content {
+  border-image-source: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/ANIJ3J7.jpg');
+}
+
+#slide_4  + .slide-label + .slide-content {
+  border-image-source: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/I43U6q0.jpg');
+}
+
+#slide_5  + .slide-label + .slide-content {
+  border-image-source: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/y4Y7xhD.jpg');
+}
+
+.slide-content img {
+  border: 20px solid rgba(19, 19, 19, 0.5);
+  box-sizing: content-box;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: -20px;
+  left: -20px;
+}
+
+.slide-content .caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  line-height: 100px;
+  height: 100px;
+  text-align: center;
+  width: 100%;
+  z-index: 0;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  background-color: white;
+  opacity: 0.8;
+}
+
+.slide-content .caption h1 {
+  margin: 0;
+  background-position: bottom;
+  background-clip: text;
+  color: transparent;
+}
+
+#slide_1  + .slide-label + .slide-content .caption h1 {
+  background-image: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/BiBZJ6J.jpg');
+}
+
+#slide_2  + .slide-label + .slide-content .caption h1 {
+  background-image: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/Q61VWzO.jpg');
+}
+
+#slide_3  + .slide-label + .slide-content .caption h1 {
+  background-image: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/ANIJ3J7.jpg');
+}
+
+#slide_4  + .slide-label + .slide-content .caption h1 {
+  background-image: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/I43U6q0.jpg');
+}
+
+#slide_5  + .slide-label + .slide-content .caption h1 {
+  background-image: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/y4Y7xhD.jpg');
+}

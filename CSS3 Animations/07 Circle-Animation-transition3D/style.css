@@ -1,0 +1,27 @@
+body{
+  background: #fff;
+  padding: 50px;
+}
+
+.circle{
+  width: 200px;
+  height: 200px;
+  background: #0099ff;
+  border-radius: 50%;
+}
+
+@-webkit-keyframes slide {
+  0%{
+    -webkit-transform: translate3D(0px,0px,0px)
+  }
+  50%{
+    -webkit-transform: translate3D(800px,0px,0px)
+  }
+  100%{
+    -webkit-transform: translate3D(0px,0px,0px)
+  }
+}
+
+#myCircle{
+  -webkit-animation: slide 2s infinite;
+}

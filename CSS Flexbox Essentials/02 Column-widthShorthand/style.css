@@ -1,0 +1,40 @@
+body{
+  font-family: sans-serif;
+}
+
+.container{
+  background: #555;
+  width: 800px;
+  height: 400px;
+  margin: 40px auto;
+  display: flex;
+}
+
+.item{
+  color: white;
+}
+
+.item1{
+  background: #d02;
+/*  flex: 2 1 150px;*/
+/*  flex: 1 2 300px;*/
+  flex: 2;
+}
+.item2{
+  background: #138;
+/*  flex: 1 1 150px;*/
+/*  flex: 1 1 300px;*/
+  flex: 1;
+}
+.item3{
+  background: #262;
+/*  flex: 1 1 150px;*/
+/*  flex: 1 1 300px;*/
+  flex: 1;
+}
+.item4{
+  background: orange;
+/*  flex: 1 1 150px;*/
+/*  flex: 1 1 300px;*/
+  flex: 1;
+}

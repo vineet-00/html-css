@@ -1,0 +1,46 @@
+
+body{
+  font-family: Arial;
+}
+
+.main-nav .menu{
+  background: #eee;
+  list-style: none;
+  padding-left: 0;
+  height: 60px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.main-nav .menu li{
+  padding: 4px;
+  padding-top: 14px;
+  height: 60px;
+}
+
+.main-nav .menu .fa{
+  display: inline-block;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+.main-nav .menu-text{
+  display: inline-block;
+}
+
+.main-nav h4, .main-nav p{
+  margin: 0;
+}
+
+.main-nav p{
+  font-size: 12px;
+}
+
+.main-nav h4{
+  color: black;
+}
+
+.main-nav a{
+  text-decoration: none;
+  color: brown;
+}

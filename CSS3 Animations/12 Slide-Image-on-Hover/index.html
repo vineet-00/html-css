@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sliding Image On Hover</title>
+
+  <style>
+    body{
+      background: #EEE;
+      padding: 100px;
+    }
+
+    .pic-container{
+      width: 150px;
+      height: 150px;
+      overflow: hidden;
+    }
+
+    .pic-container img{
+      -webkit-transition: transform .2s ease-in-out;
+    }
+
+    .pic-container img:hover{
+      -webkit-transform: translate3D(0, -150px, 0);
+    }
+
+  </style>
+
+</head>
+<body>
+  <div class="pic-container">
+    <img src="image/smiley.webp" alt="#">
+  </div>
+</body>
+</html>

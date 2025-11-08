@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Modernizr</title>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/3.11.7/modernizr.min.js"></script>
+</head>
+<body>
+	<script src='localstorage.js'></script>
+	<script>
+		Modernizr.load({
+			test: Modernizr.localstorage,
+			nope: 'localstorage.js',
+			complete: function () {
+                alert('do something');
+                }
+		})
+	</script>
+	
+</body>
+</html>

@@ -1,0 +1,16 @@
+.container{
+  background: #555;
+  width: 800px;
+  height: 400px;
+  margin: 40px auto;
+  display: flex;
+}
+
+.item{
+  
+}
+
+.item1{background: red;}
+.item2{background: blue;}
+.item3{background: green;}
+.item4{background: orange;}

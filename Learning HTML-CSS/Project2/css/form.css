@@ -1,0 +1,22 @@
+form li{
+	list-style: none;
+	margin-bottom: 20px;
+
+}
+
+form ul{
+	padding-left: 0;
+}
+
+label{
+	display: block;
+	cursor: pointer;
+	font-family: sans-serif;
+	color: #2929292;
+	padding-bottom: 8px;
+}
+
+textarea{
+	width: 400px;
+	height: 200px;
+}

@@ -1,0 +1,24 @@
+.animate-this{
+  width: 200px;
+  height: 200px;
+  background: #060;
+  position: absolute;
+/*  -webkit-animation: left-to-right 2s;*/
+  /*-webkit-animation-name: left-to-right;
+  -webkit-animation-duration: 2s;
+  -webkit-animation-timing-function: esae;
+  -webkit-animation-delay: 1s;
+  -webkit-animation-iteration-count: 3;
+  -webkit-animation-direction: alternate;*/
+/*  -webkit-animation-play-state: paused;*/
+  -webkit-animation: left-to-right 2s ease 1s 3 alternate;
+}
+
+@-webkit-keyframes left-to-right{
+  from{
+    left: 0px;
+  }
+  to{
+    left: 400px;
+  }
+}

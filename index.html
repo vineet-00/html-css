@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>HTML & CSS Projects</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family:
+                    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                    "Helvetica Neue", Arial, sans-serif;
+                background: #f5f5f5;
+                color: #333;
+                line-height: 1.6;
+            }
+
+            header {
+                background: #fff;
+                padding: 2rem 1rem;
+                text-align: center;
+                border-bottom: 1px solid #e0e0e0;
+            }
+
+            header h1 {
+                font-size: 2rem;
+                font-weight: 700;
+                margin-bottom: 0.5rem;
+            }
+
+            header p {
+                color: #666;
+                font-size: 1rem;
+            }
+
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 2rem 1rem;
+            }
+
+            .category {
+                margin-bottom: 3rem;
+            }
+
+            .category h2 {
+                font-size: 1.5rem;
+                font-weight: 600;
+                margin-bottom: 1rem;
+                color: #222;
+                border-bottom: 2px solid #333;
+                padding-bottom: 0.5rem;
+            }
+
+            .projects {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+                gap: 1.5rem;
+            }
+
+            .project-card {
+                background: #fff;
+                border: 1px solid #e0e0e0;
+                border-radius: 8px;
+                padding: 1.5rem;
+                transition:
+                    transform 0.2s,
+                    box-shadow 0.2s;
+            }
+
+            .project-card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+                border-color: #333;
+            }
+
+            .project-card h3 {
+                font-size: 1.1rem;
+                font-weight: 600;
+                margin-bottom: 0.75rem;
+                color: #333;
+            }
+
+            .project-card a {
+                display: inline-block;
+                color: #0066cc;
+                text-decoration: none;
+                font-size: 0.95rem;
+                padding: 0.5rem 0;
+                transition: color 0.2s;
+            }
+
+            .project-card a:hover {
+                color: #004499;
+                text-decoration: underline;
+            }
+
+            footer {
+                text-align: center;
+                padding: 2rem 1rem;
+                color: #666;
+                font-size: 0.9rem;
+                border-top: 1px solid #e0e0e0;
+                margin-top: 2rem;
+            }
+
+            @media (max-width: 768px) {
+                header h1 {
+                    font-size: 1.5rem;
+                }
+
+                .projects {
+                    grid-template-columns: 1fr;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>HTML & CSS Projects</h1>
+            <p>Collection of my HTML and CSS learning projects.</p>
+        </header>
+
+        <div class="container">
+            <section class="category">
+                <h2>CSS Flexbox Essentials</h2>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>Flex-Container</h3>
+                        <a
+                            href="CSS Flexbox Essentials/00 Flex-Container/Flex_Container.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Column-Width</h3>
+                        <a
+                            href="CSS Flexbox Essentials/01 Column-Width/Column_width.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Column-widthShorthand</h3>
+                        <a
+                            href="CSS Flexbox Essentials/02 Column-widthShorthand/Column_widthShorthand.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Flex-Directions</h3>
+                        <a
+                            href="CSS Flexbox Essentials/03 Flex-Directions/Flex_Directions.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Reodering-Content</h3>
+                        <a
+                            href="CSS Flexbox Essentials/04 Reodering-Content/Reordering_content.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Content-Spacing</h3>
+                        <a
+                            href="CSS Flexbox Essentials/05 Content-Spacing/Adding_content.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Wrapping-content</h3>
+                        <a
+                            href="CSS Flexbox Essentials/06 Wrapping-content/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Flex-Flow</h3>
+                        <a href="CSS Flexbox Essentials/07 Flex-Flow/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Cross-Axis-Alignment</h3>
+                        <a
+                            href="CSS Flexbox Essentials/08 Cross-Axis-Alignment/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Justifying-Content</h3>
+                        <a
+                            href="CSS Flexbox Essentials/09 Justifying-Content/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Align-Content</h3>
+                        <a
+                            href="CSS Flexbox Essentials/10 Align-Content/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Simple-Layout-Example</h3>
+                        <a
+                            href="CSS Flexbox Essentials/11 Simple-Layout-Example/index.html"
+                            >View →</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <section class="category">
+                <h2>CSS Flexbox Projects</h2>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>Project 1</h3>
+                        <a href="CSS Flexbox Projects/Project-1/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project 2</h3>
+                        <a href="CSS Flexbox Projects/Project-2/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project 3</h3>
+                        <a href="CSS Flexbox Projects/Project-3/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project 4</h3>
+                        <a href="CSS Flexbox Projects/Project-4/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project 5</h3>
+                        <a href="CSS Flexbox Projects/Project-5/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project 6</h3>
+                        <a href="CSS Flexbox Projects/Project-6/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project 7</h3>
+                        <a href="CSS Flexbox Projects/Project-7/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project 8</h3>
+                        <a href="CSS Flexbox Projects/Project-8/index.html"
+                            >View →</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <section class="category">
+                <h2>CSS Grid Layout Projects</h2>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>Project 1</h3>
+                        <a
+                            href="CSS Grid Layout Projects/Project-1 alternative approach/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project 2</h3>
+                        <a href="CSS Grid Layout Projects/Project-2/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project 3</h3>
+                        <a href="CSS Grid Layout Projects/Project-3/index.html"
+                            >View →</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <section class="category">
+                <h2>CSS3</h2>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>Border-Radius</h3>
+                        <a href="CSS3/00 Border-Radius/Border-Radius.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Text-Shadow</h3>
+                        <a href="CSS3/01 Text-Shadow/Text-Shadow.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Linear-Gradient</h3>
+                        <a href="CSS3/02 Linear-Gradient/Linear-Gradient.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Columns</h3>
+                        <a href="CSS3/03 Columns/cloumns.html">View →</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Media</h3>
+                        <a href="CSS3/04 Media/Media.html">View →</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Transitions</h3>
+                        <a href="CSS3/05 Transitions/transition.html">View →</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Selectors</h3>
+                        <a href="CSS3/06 Selectors/selectors.html">View →</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Adjacent-Selector</h3>
+                        <a
+                            href="CSS3/07 Adjacent Selector/Adjacent_Selector.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>SiblingCombinator</h3>
+                        <a
+                            href="CSS3/08 SiblingCombinator/siblingCombinator.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Target-Element-By-Name</h3>
+                        <a href="CSS3/09 Target-Element-By-Name/Selector.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>First-Line&Letter</h3>
+                        <a href="CSS3/10 First-Line&Letter/Letter&Line.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Build-a-Flipping-Card</h3>
+                        <a
+                            href="CSS3/11 Build-a-Flipping-Card/Flipping_Card.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Caption-with-text</h3>
+                        <a
+                            href="CSS3/12 Caption-with-text/caption_with_text.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Reapting Gradients & Shuffled papers</h3>
+                        <a
+                            href="CSS3/13 Reapting Gradients & Shuffled papers/Journals.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Slider</h3>
+                        <a href="CSS3/14 Slider/Slider.html">View →</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="category">
+                <h2>CSS3 3D Essentials</h2>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>3D-Transform</h3>
+                        <a href="CSS3 3D Essentials/01 3D-Transform/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Origin-&-Perspective</h3>
+                        <a
+                            href="CSS3 3D Essentials/02 Origin-&-Perspective/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Impress.js-Project</h3>
+                        <a
+                            href="CSS3 3D Essentials/04 Impress.js-Project/demo.html"
+                            >View →</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <section class="category">
+                <h2>CSS3 Animations</h2>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>Transition Primer</h3>
+                        <a
+                            href="CSS3 Animations/01 Transition-Primer/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>3D Transform</h3>
+                        <a href="CSS3 Animations/02 3D Transform/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project-1</h3>
+                        <a href="CSS3 Animations/03 Project-1/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Animation-Primer</h3>
+                        <a href="CSS3 Animations/04 Animation-Primer/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Key-Frames</h3>
+                        <a href="CSS3 Animations/05 Key-Frames/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Project-transition3D</h3>
+                        <a
+                            href="CSS3 Animations/06 Project-transition3D/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Circle-Animation-transition3D</h3>
+                        <a
+                            href="CSS3 Animations/07 Circle-Animation-transition3D/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Count-Event</h3>
+                        <a href="CSS3 Animations/08 Count-Event/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Jittery-Animation</h3>
+                        <a
+                            href="CSS3 Animations/09 Jittery-Animation/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Click-to-move-the-circle</h3>
+                        <a
+                            href="CSS3 Animations/10 Click-to-move-the-circle/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Recreating-Blink-Tag</h3>
+                        <a
+                            href="CSS3 Animations/11 Recreating-Blink-Tag/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Slide-Image-on-Hover</h3>
+                        <a
+                            href="CSS3 Animations/12 Slide-Image-on-Hover/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Ken-Burns-Effect</h3>
+                        <a href="CSS3 Animations/13 Ken-Burns-Effect/index.html"
+                            >View →</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <section class="category">
+                <h2>CSS3 Branding and Presentation</h2>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>SVG Logo</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/01 SVG-Logo/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Background-patterns</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/02 Background-patterns/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Personal-Business-card</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/03 Personal-Business-card/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Polaroid-Photogallery</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/04 Polaroid-Photogallery/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Parallex-Cover-Section</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/05 Parallex-Cover-Section/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Animated-Stoplight-Effect</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/06 Animated-Stoplight-Effect/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Motion-Typography</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/07 Motion-Typography/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Horizontal-Picture-Book</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/08 Horizontal-Picture-Book/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Powerpoint-Presentation-CSS3</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/09 Powerpoint-Presentation-CSS3/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Sprite-Animation</h3>
+                        <a
+                            href="CSS3 Branding and Presentation/10 Sprite-Animation/index.html"
+                            >View →</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <section class="category">
+                <h2>CSS3 UI and Layout Projects</h2>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>Loading-Animation</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/01 Lodaing-Animation/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Intersting-Links</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/02 Intersting-Links/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Engaging-Buttons</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/03 Engaging-Buttons/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Equal-Height-Columns</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/04 Equal-Height-Columns/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Animated-CSS3-Tabs</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/05 Animated-CSS3-Tabs/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Tooltips-and-Citations</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/06 Tooltips-and-Citations/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Modals-And-Notifications</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/07 Modals-And-Notifications/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Menu-Styles</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/08 Menu-Styles/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Slider</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/09 Slider/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Rotatable-Cube</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/10 Rotatable-Cube/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>CSS3-Carousel</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/11 CSS3-Carousel/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>CSS3-Flipbook</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/12 CSS3-Flipbook/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>Borders-And-Backgrounds</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/13 Borders-And-Backgrounds/index.html"
+                            >View →</a
+                        >
+                    </div>
+                    <div class="project-card">
+                        <h3>CSS3 Fullscreen-Girds</h3>
+                        <a
+                            href="CSS3 UI and Layout Projects/14 CSS3 Fullscreen-Girds/index.html"
+                            >View →</a
+                        >
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <p>HTML & CSS Projects Collection</p>
+        </footer>
+    </body>
+</html>
